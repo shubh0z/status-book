@@ -1,0 +1,10 @@
+{
+  "name": "Status B00k 100",
+  "description": "A gorgeous gym and club member management system to track active and due memberships, admission fees, and activity logs, featuring a polished dark-themed dashboard.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
